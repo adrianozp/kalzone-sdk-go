@@ -6,7 +6,7 @@ service `PLATFORM_QUEUE_URL`, `PLATFORM_QUEUE_TOKEN` and `PLATFORM_QUEUE_SIGNING
 this module uses them. Standard library only.
 
 ```sh
-go get github.com/klzn-labs/kalzone-sdk-go/queue
+go get github.com/adrianozp/kalzone-sdk-go/queue
 ```
 
 ## Publish
